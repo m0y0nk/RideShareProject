@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: demo
+  data:
+    mongodb:
+      uri: mongodb://127.0.0.1:27017/rideshare?directConnection=true&serverSelectionTimeoutMS=2000&appName=mongosh+2.5.1
+
+server:
+  port: 8080
+
+logging:
+  level:
+    org.springframework.security: INFO
+    org.springframework.data.mongodb: DEBUG
+    com.example.vh: DEBUG
+
